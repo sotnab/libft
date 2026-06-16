@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 13:54:05 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/16 14:33:59 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/16 23:35:01 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,7 +44,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	while (dst[i] && i < size)
 		i++;
 	if (i == size)
-		return (size);
+		return (size + ft_strlen(src));
 	total_len = ft_strlen(dst) + ft_strlen(src);
 	if (size == 0)
 		return (total_len);

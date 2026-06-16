@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/15 18:30:42 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/16 19:44:07 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/16 23:58:58 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,8 @@
 
 int	main(void)
 {
-	printf("%d\n", ft_atoi("123"));
+	printf("%s\n", ft_strnstr((char *)"", "coucou", -1));
+
 
 	// ft_isalpha(int c); basic tests passed
 	// ft_isdigit(int c); basic tests passed

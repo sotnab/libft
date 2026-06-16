@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 19:15:11 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/16 19:43:32 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/16 23:38:51 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,9 +29,10 @@ int	ft_atoi(const char *nptr)
 	sign = 1;
 	while (*nptr && ft_isspace(*nptr))
 		nptr++;
-	if (*nptr && *nptr == '-')
+	if (*nptr && (*nptr == '-' || *nptr == '+'))
 	{
-		sign = -1;
+		if (*nptr == '-')
+			sign = -1;
 		nptr++;
 	}
 	while (*nptr && ft_isdigit(*nptr))
