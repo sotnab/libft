@@ -35,6 +35,9 @@ OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)
 
+test: $(NAME)
+	$(CC) $(CFLAGS) main.c $(NAME) -o test
+
 $(NAME): $(OBJS)
 	ar rc $(NAME) $(OBJS)
 	ranlib $(NAME)
@@ -46,7 +49,7 @@ clean:
 	rm -rf $(OBJS)
 
 fclean:
-	rm -rf $(OBJS) $(NAME)
+	rm -rf $(OBJS) $(NAME) test
 
 re: fclean all
 
