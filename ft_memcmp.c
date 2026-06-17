@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 18:02:45 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/16 18:37:09 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/17 18:51:48 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,5 +25,5 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 		i++;
 	if (i == n)
 		return (0);
-	return (first[i] - second[i]);	
+	return (first[i] - second[i]);
 }
