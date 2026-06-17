@@ -28,7 +28,8 @@ SRCS := ft_atoi.c \
 		ft_strlcpy.c \
 		ft_strnstr.c \
 		ft_tolower.c \
-		ft_strtrim.c
+		ft_strtrim.c \
+		ft_split.c
 
 OBJS = $(SRCS:.c=.o)
 
