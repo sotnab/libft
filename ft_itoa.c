@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 09:43:49 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/18 10:27:06 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/18 12:51:05 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,7 +52,6 @@ char *ft_itoa(int n)
 	char *result;
 
 	len = intlen(n);
-	printf("size: %ld ", len);
 	result = malloc(sizeof(char) * (len + 1));
 	if (!result)
 		return (NULL);
