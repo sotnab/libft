@@ -6,20 +6,15 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/15 18:06:17 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/16 18:37:18 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/18 18:21:50 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stddef.h>
+#include "libft.h"
+
 
 void	ft_bzero(void *s, size_t n)
 {
-	size_t	i;
-
-	i = 0;
-	while (s && i < n)
-	{
-		*((char *)s + i) = '\0';
-		i++;
-	}
+	ft_memset(s, 0, n);
 }

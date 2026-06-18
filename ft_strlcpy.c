@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 13:18:44 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/17 18:54:33 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/18 18:30:09 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,14 +17,15 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {
 	size_t	i;
 
-	if (size == 0)
-		return (ft_strlen(src));
-	i = 0;
-	while (src[i] && i < size - 1)
+	if (size != 0)
 	{
-		dst[i] = src[i];
-		i++;
+		i = 0;
+		while (src[i] && i < size - 1)
+		{
+			dst[i] = src[i];
+			i++;
+		}
+		dst[i] = '\0';
 	}
-	dst[i] = '\0';
 	return (ft_strlen(src));
 }
