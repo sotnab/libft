@@ -6,16 +6,16 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 09:43:49 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/18 12:51:05 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/18 16:31:16 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdio.h>
 #include <stdlib.h>
 
-static size_t intlen(int n)
+static size_t	intlen(int n)
 {
-	size_t len;
+	size_t	len;
 
 	len = 1;
 	if (n < 0)
@@ -28,7 +28,7 @@ static size_t intlen(int n)
 	return (len);
 }
 
-static char *convert_int(char *str, int n, int len)
+static char	*convert_int(char *str, int n, int len)
 {
 	str[len--] = '\0';
 	if (n < 0)
@@ -46,10 +46,10 @@ static char *convert_int(char *str, int n, int len)
 	return (str);
 }
 
-char *ft_itoa(int n)
+char	*ft_itoa(int n)
 {
-	size_t len;
-	char *result;
+	size_t	len;
+	char	*result;
 
 	len = intlen(n);
 	result = malloc(sizeof(char) * (len + 1));
