@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/15 18:30:42 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/17 23:39:55 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/18 10:15:58 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,11 @@
 
 int	main(void)
 {
-	ft_split("     ", ' ');
+	printf("|%s|\n", ft_itoa(-2));
+	printf("|%s|\n", ft_itoa(-256));
+	printf("|%s|\n", ft_itoa(12313));
+	printf("|%s|\n", ft_itoa(0));
+	printf("|%s|\n", ft_itoa(1));
+	printf("|%s|\n", ft_itoa(__INT32_MAX__));
 	return (0);
 }

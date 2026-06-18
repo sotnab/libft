@@ -29,13 +29,16 @@ SRCS := ft_atoi.c \
 		ft_strnstr.c \
 		ft_tolower.c \
 		ft_strtrim.c \
-		ft_split.c
+		ft_split.c \
+		ft_itoa.c \
+		ft_strmapi.c \
+		ft_striteri.c
 
 OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)
 
-test: $(NAME)
+test: $(NAME) main.c
 	$(CC) $(CFLAGS) main.c $(NAME) -o test
 
 $(NAME): $(OBJS)
