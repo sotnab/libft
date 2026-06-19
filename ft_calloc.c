@@ -6,12 +6,11 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 13:22:35 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 16:31:02 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/19 16:34:55 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
-#include <errno.h>
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
@@ -21,10 +20,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 
 	calculated = nmemb * size;
 	if (size != 0 && nmemb > (__INT_MAX__ / size))
-	{
-		errno = ENOMEM;
 		return (NULL);
-	}
 	result = malloc(calculated);
 	if (!result)
 		return (NULL);

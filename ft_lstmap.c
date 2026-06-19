@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 14:34:26 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 16:31:11 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/19 17:21:04 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,6 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	t_list	*new;
 	t_list	*current;
 
-	(void)del;
 	if (!lst)
 		return (NULL);
 	new = ft_lstnew(f(lst->content));
