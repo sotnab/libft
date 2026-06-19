@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 17:52:19 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/16 18:37:13 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/19 09:34:55 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	i = 0;
 	while (i < n)
 	{
-		if (*((unsigned char *)s + i) == (unsigned char)c)
+		if (((unsigned char *)s)[i] == (unsigned char)c)
 			return ((void *)s + i);
 		i++;
 	}

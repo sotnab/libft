@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 13:12:21 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/17 13:56:15 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/19 10:05:37 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,6 @@
 
 char	*ft_strdup(const char *s)
 {
-	size_t	i;
 	size_t	length;
 	char	*result;
 
@@ -23,12 +22,6 @@ char	*ft_strdup(const char *s)
 	result = malloc((length + 1) * sizeof(char));
 	if (!result)
 		return (NULL);
-	i = 0;
-	while (i < length)
-	{
-		result[i] = s[i];
-		i++;
-	}
-	result[i] = '\0';
+	ft_strlcpy(result, s, length + 1);
 	return (result);
 }
