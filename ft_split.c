@@ -6,32 +6,29 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 22:17:10 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/17 23:43:14 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/19 12:26:31 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
 #include "libft.h"
 
-static size_t	tab_len(char **tab)
-{
-	size_t	len;
-
-	len = 0;
-	while (tab && tab[len])
-		len++;
-	return (len);
-}
-
 static char	**append_to_tab(char **old, char *src, size_t n)
 {
 	char	**result;
 	size_t	i;
+	size_t	len;
 
-	result = malloc(sizeof(char *) * (tab_len(old) + 2));
-	i = -1;
-	while (old && old[++i])
+	len = 0;
+	while (old && old[len])
+		len++;
+	result = malloc(sizeof(char *) * (len + 2));
+	i = 0;
+	while (old && old[i])
+	{
 		result[i] = old[i];
+		i++;
+	}
 	result[i] = ft_substr(src, 0, n);
 	result[i + 1] = NULL;
 	free(old);

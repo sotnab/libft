@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 13:51:37 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/18 14:01:00 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/19 12:59:50 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 t_list	*ft_lstlast(t_list *lst)
 {
-	if (!lst || !lst->next)
-		return (lst);
-	return (ft_lstlast(lst->next));
+	while (lst && lst->next)
+		lst = lst->next;
+	return (lst);
 }

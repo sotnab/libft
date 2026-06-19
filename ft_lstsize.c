@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 13:45:17 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/18 13:50:59 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/19 12:54:29 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,13 @@
 
 int	ft_lstsize(t_list *lst)
 {
-	if (!lst)
-		return (0);
-	return (1 + ft_lstsize(lst->next));
+	size_t	len;
+
+	len = 0;
+	while (lst)
+	{
+		lst = lst->next;
+		len++;
+	}
+	return (len);
 }

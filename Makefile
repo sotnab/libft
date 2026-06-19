@@ -1,7 +1,7 @@
 NAME = libft.a
 
 CC = cc
-CFLAGS = -g -Wall -Wextra -Werror
+CFLAGS = -Wall -Wextra -Werror
 
 SRCS := ft_atoi.c \
 		ft_isalnum.c \
@@ -51,9 +51,6 @@ OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)
 
-test: $(NAME) main.c
-	$(CC) $(CFLAGS) main.c $(NAME) -o test
-
 $(NAME): $(OBJS)
 	ar rc $(NAME) $(OBJS)
 	ranlib $(NAME)
@@ -65,7 +62,7 @@ clean:
 	rm -rf $(OBJS)
 
 fclean:
-	rm -rf $(OBJS) $(NAME) test
+	rm -rf $(OBJS) $(NAME)
 
 re: fclean all
 
