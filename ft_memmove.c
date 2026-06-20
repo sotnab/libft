@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memmove.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/15 18:15:30 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 16:31:16 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/20 11:45:27 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 {
 	if (dest < src)
 		return (ft_memcpy(dest, src, n));
-	else
+	else if (n != 0)
 	{
 		while (1)
 		{
