@@ -6,12 +6,11 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 18:33:05 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 16:31:28 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/21 11:53:24 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stddef.h>
-#include <stdio.h>
 #include "libft.h"
 
 char	*ft_strnstr(const char *big, const char *little, size_t len)

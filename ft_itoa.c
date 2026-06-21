@@ -6,11 +6,10 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 09:43:49 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 16:31:07 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/21 11:51:34 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
 #include <stdlib.h>
 
 static size_t	intlen(int n)
