@@ -1,8 +1,50 @@
+## ----------------------------------------------------------------------
+## Makefile
+## ----------------------------------------------------------------------
+## This Makefile is building libft - static library consisting of
+## reimplementation of useful functions from libc, third-party libraries and
+## singly linked list
+## ----------------------------------------------------------------------
+## RULES:
+## 		=> all - build project
+##		=> re - rebuilds project
+##		=> clean - remove object files
+##		=> fclean - remove object files and generated library
+## RESULT:
+##		=> static library - libft.a
+## ----------------------------------------------------------------------
+
+# ----------------------------------------------------------------------
+# COLORS & STYLES (ANSI Escape Sequences)
+# ----------------------------------------------------------------------
+
+# Need to use 'printf' instead of 'echo' on some systems for cross-compatibility
+ESC          := $(shell printf '\033')
+RESET        := $(ESC)[0m
+DIM          := $(ESC)[2m
+
+# Foreground Colors
+BLACK        := $(ESC)[30m
+RED          := $(ESC)[31m
+GREEN        := $(ESC)[32m
+YELLOW       := $(ESC)[33m
+BLUE         := $(ESC)[34m
+MAGENTA      := $(ESC)[35m
+CYAN         := $(ESC)[36m
+WHITE        := $(ESC)[37m
+# ----------------------------------------------------------------------
+# PROJECT SETTINGS
+# ----------------------------------------------------------------------
+
+# Naming
 NAME = libft.a
 
+# Compiler configuration
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
+MAKEFLAGS += --no-print-directory
 
+# Source files
 SRCS := ft_atoi.c \
 		ft_isalnum.c \
 		ft_isdigit.c \
@@ -46,24 +88,40 @@ SRCS := ft_atoi.c \
 		ft_lstclear.c \
 		ft_lstiter.c \
 		ft_lstmap.c
-
 OBJS = $(SRCS:.c=.o)
 
+# ----------------------------------------------------------------------
+# BUILD RULES
+# ----------------------------------------------------------------------
+
+# Default rule
 all: $(NAME)
 
+# Build project
 $(NAME): $(OBJS)
-	ar rc $(NAME) $(OBJS)
-	ranlib $(NAME)
+	@echo "$(BLUE)[🔗 ARCHIVING]$(RESET) $(WHITE)Generating library: $(NAME)...$(RESET)"
+	@ar rc $(NAME) $(OBJS)
+	@ranlib $(NAME)
+	@echo "$(GREEN)✨ Build Successful! [$(NAME) is ready]$(RESET)"
 
+# Compile .c files
 %.o: %.c
-	$(CC) $(CFLAGS) -c -o $@ $<
+	@echo "  $(YELLOW)[🛠️ COMPILING]$(RESET) $(DIM)$<$(RESET) -> $(BOLD)$@$(RESET)"
+	@$(CC) $(CFLAGS) -c -o $@ $<
 
+# Remove object files
 clean:
-	rm -rf $(OBJS)
+	@echo "$(MAGENTA)[🧹 CLEAN]$(RESET) Removing objects..."
+	@rm -rf $(OBJS)
+	@echo "$(GREEN)✨ Cleanup complete.$(RESET)"
 
+# Remove object files and generated library
 fclean:
-	rm -rf $(OBJS) $(NAME)
+	@echo "$(MAGENTA)[🧹 CLEAN]$(RESET) Removing compiled binaries and objects..."
+	@rm -rf $(OBJS) $(NAME)
+	@echo "$(GREEN)✨ Cleanup complete.$(RESET)"
 
+# Rebuild whole project
 re: fclean all
 
 .PHONY: all clean fclean re
