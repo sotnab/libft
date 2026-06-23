@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 22:17:10 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 12:49:07 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 14:48:50 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,20 @@
 #include "libft.h"
 
 // TODO: handle malloc fail
+
+/** @brief Free a string array and its contents.
+ * 
+ * 	@param tab	string array to be freed
+ */
+void	free_tab(char **tab)
+{
+	size_t	i;
+
+	i = 0;
+	while (tab && tab[i])
+		free(tab[i++]);
+	free(tab);
+}
 
 /** @brief Append a new string to an array of strings
  *
@@ -33,6 +47,11 @@ static char	**append_to_tab(char **old, char *src, size_t n)
 	while (old && old[len])
 		len++;
 	result = malloc(sizeof(char *) * (len + 2));
+	if (!result)
+	{
+		free_tab(old);
+		return (NULL);
+	}
 	i = 0;
 	while (old && old[i])
 	{
@@ -61,6 +80,8 @@ char	**ft_split(char const *s, char c)
 
 	str = (char *)s;
 	result = malloc(sizeof(char *));
+	if (!result)
+		return (NULL);
 	*result = NULL;
 	while (*str)
 	{
@@ -72,6 +93,8 @@ char	**ft_split(char const *s, char c)
 		len = str - start;
 		if (start < str)
 			result = append_to_tab(result, start, len);
+		if (!result)
+			return (NULL);
 	}
 	return (result);
 }
