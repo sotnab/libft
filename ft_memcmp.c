@@ -6,12 +6,19 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 18:02:45 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 16:31:15 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 12:59:54 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stddef.h>
 
+/** @brief Compare n bytes of memory
+ *
+ * @param s1	first pointer to memory
+ * @param s2	second pointer to memory
+ * @param n		number of bytes to compare
+ * @return		difference between memory
+ */
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
 	size_t			i;

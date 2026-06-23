@@ -6,13 +6,21 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 13:56:37 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 16:31:31 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 13:34:42 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
 #include "libft.h"
 
+/** @brief Create a new string that is a part of a string
+ *
+ * @param s		source
+ * @param start	starting position
+ * @param len	number of character to be copied
+ * @return		pointer to copied string
+ * @retval NULL	if memory allocation fails
+ */
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	size_t	i;

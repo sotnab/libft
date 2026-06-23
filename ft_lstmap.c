@@ -6,13 +6,21 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 14:34:26 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 17:21:04 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 12:24:37 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
 #include "libft.h"
 
+/** @brief Create new list with content modified by f function
+ *
+ * @param lst	pointer to list node
+ * @param f		pointer to function that modifies the content
+ * @param del	pointer to function used to delete content if error occurs
+ * @return		pointer to a new list
+ * @retval NULL	memory allocation error occured
+ */
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*new;

@@ -6,13 +6,21 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 18:33:05 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/21 11:53:24 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 13:28:21 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stddef.h>
 #include "libft.h"
 
+/** @brief Find first occurence of a string in another string
+ *
+ * @param big		destination
+ * @param little	source
+ * @param len		length of big
+ * @return			pointer to string found
+ * @retval NULL		when little is not found in big
+ */
 char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
 	size_t	i;

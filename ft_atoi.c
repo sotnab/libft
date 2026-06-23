@@ -6,13 +6,20 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 19:15:11 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 16:31:00 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 11:21:03 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stddef.h>
 #include "libft.h"
 
+/** @brief Check if char is a whitespace
+ *
+ * @param c		character to check
+ * @return		status
+ * @retval 0	char is a whitespace
+ * @retval 1	char is not a whitespace
+*/
 static int	ft_isspace(const char c)
 {
 	if (c == ' ' || c == '\f' || c == '\n'
@@ -21,6 +28,11 @@ static int	ft_isspace(const char c)
 	return (0);
 }
 
+/** @brief Convert string to an integer
+ *
+ * @param nptr	string containing a number
+ * @return		resulting integer
+ */
 int	ft_atoi(const char *nptr)
 {
 	int	result;

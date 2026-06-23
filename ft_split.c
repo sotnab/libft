@@ -6,13 +6,23 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 22:17:10 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 16:31:20 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 12:49:07 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
 #include "libft.h"
 
+// TODO: handle malloc fail
+
+/** @brief Append a new string to an array of strings
+ *
+ * @param old	pointer to an old array
+ * @param src	pointer to a string
+ * @param n		size of the new string
+ * @return		pointer to the new array
+ * @retval NULL	memory allocation failed
+ */
 static char	**append_to_tab(char **old, char *src, size_t n)
 {
 	char	**result;
@@ -35,6 +45,13 @@ static char	**append_to_tab(char **old, char *src, size_t n)
 	return (result);
 }
 
+/** @brief Split a string by passed character and create an array of words
+ *
+ * @param s		string to split
+ * @param c		delimiter
+ * @return		pointer to an array of words
+ * @retval NULL	memory allocation failed
+ */
 char	**ft_split(char const *s, char c)
 {
 	char	**result;

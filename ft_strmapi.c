@@ -6,13 +6,20 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 10:44:39 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 16:31:27 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 13:25:30 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
 #include "libft.h"
 
+/** @brief Create a new string with every character modified by passed function
+ *
+ * @param s		string
+ * @param f		function used to modify every character
+ * @return		pointer to new string
+ * @retval NULL	if memory allocation fails
+ */
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
 	size_t	len;

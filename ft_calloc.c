@@ -6,16 +6,23 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 13:22:35 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 16:34:55 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 11:26:06 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
+#include "libft.h"
 
+/** @brief allocate memory filled with zeros
+ *
+ * @param nmemb	number of elements
+ * @param size	size of element
+ * @return		allocated cleared memory
+ * @retval NULL	memory allocation error	
+ */
 void	*ft_calloc(size_t nmemb, size_t size)
 {
 	size_t	calculated;
-	size_t	i;
 	void	*result;
 
 	calculated = nmemb * size;
@@ -24,8 +31,6 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	result = malloc(calculated);
 	if (!result)
 		return (NULL);
-	i = 0;
-	while (i < calculated)
-		*((char *)result + i++) = 0;
+	ft_bzero(result, calculated);
 	return (result);
 }

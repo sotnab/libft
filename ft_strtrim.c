@@ -6,13 +6,21 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 15:33:20 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 16:31:30 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 13:33:07 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
 #include "libft.h"
 
+/** @brief Checkif character is in charset
+ *
+ * @param c			character
+ * @param charset	set of characters
+ * @return			status
+ * @retval 0		when character is not in charset
+ * @retval 1		when character is in charset
+ */
 static int	is_in_charset(char c, char const *set)
 {
 	while (*set)
@@ -21,6 +29,13 @@ static int	is_in_charset(char c, char const *set)
 	return (0);
 }
 
+/** @brief Trim string from characters passed in charset
+ *
+ * @param s1	string to trim
+ * @param set	characters to remove
+ * @return		pointer to a new trimmed string
+ * @retval NULL	if memory allocation fails
+ */
 char	*ft_strtrim(char const *s1, char const *set)
 {
 	char	*result;

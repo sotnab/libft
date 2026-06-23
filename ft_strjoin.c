@@ -6,13 +6,20 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 14:25:30 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/19 16:31:24 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 13:17:46 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
 #include "libft.h"
 
+/** @brief Create a new string out of passed two
+ *
+ * @param s1	first string
+ * @param s2	second string
+ * @return		pointer to created string
+ * @retval NULL	if memory allocation failed
+ */
 char	*ft_strjoin(char const *s1, char const *s2)
 {
 	size_t	s1_len;
