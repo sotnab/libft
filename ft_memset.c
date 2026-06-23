@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/15 16:09:16 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 15:23:27 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 16:07:57 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,7 @@
  * @param c		value
  * @param n		number of bytes to set
  * @return		address of s
+ * @retval s	when s is NULL
  */
 void	*ft_memset(void *s, int c, size_t n)
 {

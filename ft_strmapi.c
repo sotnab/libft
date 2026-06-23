@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 10:44:39 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 15:49:46 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 16:08:44 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@
  * @param s		string
  * @param f		function used to modify every character
  * @return		pointer to new string
- * @retval NULL	if memory allocation fails
+ * @retval NULL	if memory allocation fails or s is NULL
  */
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {

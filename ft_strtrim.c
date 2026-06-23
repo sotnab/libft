@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 15:33:20 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 16:01:21 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 16:10:22 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,7 @@ static int	is_in_charset(char c, char const *set)
  * @param s1	string to trim
  * @param set	characters to remove
  * @return		pointer to a new trimmed string
- * @retval NULL	if memory allocation fails
+ * @retval NULL	if memory allocation fails or s1 is NULL
  */
 char	*ft_strtrim(char const *s1, char const *set)
 {

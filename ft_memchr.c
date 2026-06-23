@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 17:52:19 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 15:19:06 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 16:06:45 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@
  * @param c		byte to find
  * @param n		number of bytes to search
  * @return		pointer to byte found
- * @retval NULL	byte is not found
+ * @retval NULL	byte is not found or s is NULL
  */
 void	*ft_memchr(const void *s, int c, size_t n)
 {

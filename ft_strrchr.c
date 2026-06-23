@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 15:25:41 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 15:48:21 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 16:10:11 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@
  * @param s		pointer to string
  * @param c		character to find
  * @return		pointer to character found
- * @retval NULL	character is not found
+ * @retval NULL	character is not found or s is NULL
  */
 char	*ft_strrchr(const char *s, int c)
 {

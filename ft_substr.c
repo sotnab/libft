@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 13:56:37 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 15:48:01 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 16:10:28 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@
  * @param start	starting position
  * @param len	number of character to be copied
  * @return		pointer to copied string
- * @retval NULL	if memory allocation fails
+ * @retval NULL	if memory allocation fails or s is NULL
  */
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {

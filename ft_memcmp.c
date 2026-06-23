@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 18:02:45 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 15:19:58 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 16:07:13 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,7 @@
  * @param s2	second pointer to memory
  * @param n		number of bytes to compare
  * @return		difference between memory
+ * @retval 0	when s1 or s2 is NULL
  */
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {

@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 19:15:11 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 15:51:13 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 16:03:53 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,6 +32,7 @@ static int	ft_isspace(const char c)
  *
  * @param nptr	string containing a number
  * @return		resulting integer
+ * @retval 0	when string is NULL
  */
 int	ft_atoi(const char *nptr)
 {

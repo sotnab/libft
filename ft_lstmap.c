@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 14:34:26 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 12:24:37 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 16:06:15 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@
  * @param f		pointer to function that modifies the content
  * @param del	pointer to function used to delete content if error occurs
  * @return		pointer to a new list
- * @retval NULL	memory allocation error occured
+ * @retval NULL	memory allocation error occured or lst is NULL
  */
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {

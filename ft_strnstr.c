@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 18:33:05 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 15:49:04 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 16:09:40 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,8 @@
  * @param little	source
  * @param len		length of big
  * @return			pointer to string found
- * @retval NULL		when little is not found in big
+ * @retval NULL		when little is not found in big or big is NULL
+ * @retval big		when little is NULL or little is an empty string
  */
 char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
