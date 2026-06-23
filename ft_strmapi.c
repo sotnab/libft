@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 10:44:39 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 13:25:30 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 15:49:46 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,8 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	size_t	i;
 	char	*result;
 
+	if (!s)
+		return (NULL);
 	len = ft_strlen(s);
 	result = malloc(sizeof(char) * (len + 1));
 	if (!result)

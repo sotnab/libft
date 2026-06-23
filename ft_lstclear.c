@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 14:12:08 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 11:48:37 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 15:10:31 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ void	ft_lstclear(t_list **lst, void (*del)(void *))
 {
 	t_list	*next;
 
-	while (*lst)
+	while (lst && *lst)
 	{
 		next = (*lst)->next;
 		del((*lst)->content);

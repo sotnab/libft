@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 15:25:41 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 12:37:07 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 15:48:21 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,6 +24,8 @@ char	*ft_strrchr(const char *s, int c)
 	char	*current;
 	char	chr;
 
+	if (!s)
+		return (NULL);
 	current = (char *)s;
 	chr = (char)c;
 	while (*current)

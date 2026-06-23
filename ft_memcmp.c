@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 18:02:45 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 12:59:54 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 15:19:58 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,6 +25,8 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 	unsigned char	*first;
 	unsigned char	*second;
 
+	if (!s1 || !s2)
+		return (0);
 	first = (unsigned char *)s1;
 	second = (unsigned char *)s2;
 	i = 0;

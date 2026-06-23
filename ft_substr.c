@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 13:56:37 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 13:34:42 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 15:48:01 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,6 +27,8 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	size_t	j;
 	char	*result;
 
+	if (!s)
+		return (NULL);
 	i = 0;
 	while (s[i] && i < start)
 		i++;

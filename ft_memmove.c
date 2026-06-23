@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/15 18:15:30 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 13:09:55 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 15:21:46 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,8 @@
  */
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
+	if (!dest || !src)
+		return (NULL);
 	if (dest < src)
 		return (ft_memcpy(dest, src, n));
 	else if (n != 0)

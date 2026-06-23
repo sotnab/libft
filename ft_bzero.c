@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/15 18:06:17 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 11:24:40 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 15:07:47 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,5 +20,6 @@
  */
 void	ft_bzero(void *s, size_t n)
 {
-	ft_memset(s, 0, n);
+	if (s)
+		ft_memset(s, 0, n);
 }

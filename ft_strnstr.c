@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 18:33:05 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 13:28:21 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 15:49:04 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,9 +26,9 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	size_t	i;
 	size_t	j;
 
-	if (!*little)
+	if (!little || !*little)
 		return ((char *)big);
-	if (len == 0)
+	if (!big || len == 0)
 		return (NULL);
 	i = 0;
 	while (big[i] && i < len)

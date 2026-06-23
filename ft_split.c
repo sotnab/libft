@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 22:17:10 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 14:48:50 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 15:25:25 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -83,7 +83,7 @@ char	**ft_split(char const *s, char c)
 	if (!result)
 		return (NULL);
 	*result = NULL;
-	while (*str)
+	while (str && *str)
 	{
 		while (*str && *str == c)
 			str++;

@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 15:33:20 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 13:33:07 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/06/23 16:01:21 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,7 +43,11 @@ char	*ft_strtrim(char const *s1, char const *set)
 	char	*end;
 	size_t	size;
 
+	if (!s1)
+		return (NULL);
 	start = (char *)s1;
+	if (!start)
+		return (start);
 	while (*start && is_in_charset(*start, set))
 		start++;
 	end = start;
