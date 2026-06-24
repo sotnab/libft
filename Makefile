@@ -1,13 +1,12 @@
 ## ----------------------------------------------------------------------
 ## Makefile
 ## ----------------------------------------------------------------------
-## This Makefile is building libft - static library consisting of
-## reimplementation of useful functions from libc, third-party libraries and
-## singly linked list
+## This Makefile builds libft, a static library that features a singly linked list
+## and reimplements useful functions from libc and third-party libraries.
 ## ----------------------------------------------------------------------
 ## RULES:
 ## 		=> all - build project
-##		=> re - rebuilds project
+##		=> re - rebuild project
 ##		=> clean - remove object files
 ##		=> fclean - remove object files and generated library
 ## RESULT:
