@@ -125,4 +125,5 @@ make re
 
 AI was used for:
 
-* Finding out reason for some weird errors
+* Structure of README.md and repetitive function descriptions
+* Interpreting behavior of libc functions
