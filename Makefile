@@ -40,7 +40,7 @@ NAME = libft.a
 
 # Compiler configuration
 CC = cc
-CFLAGS = -Wall -Wextra -Werror
+CFLAGS = -Wall -Wextra -Werror -I.
 MAKEFLAGS += --no-print-directory
 
 # Source files
@@ -86,7 +86,16 @@ SRCS := ft_atoi.c \
 		ft_lstdelone.c \
 		ft_lstclear.c \
 		ft_lstiter.c \
-		ft_lstmap.c
+		ft_lstmap.c \
+		get_next_line.c \
+		ft_printf/ft_printf.c \
+		ft_printf/ft_printf_ascii.c \
+		ft_printf/ft_printf_numbers.c \
+		ft_printf/ft_printf_conversions.c \
+		ft_printf/ft_printf_print.c \
+		ft_printf/ft_printf_utils.c \
+		ft_printf/ft_ultohex.c \
+		ft_printf/ft_ltoa.c
 OBJS = $(SRCS:.c=.o)
 
 # ----------------------------------------------------------------------
