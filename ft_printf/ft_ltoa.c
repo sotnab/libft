@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_ltoa.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/25 10:33:41 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/27 18:24:34 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:15:34 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,11 +60,6 @@ static char	*convert_long(char *str, long n, int len)
 	return (str);
 }
 
-/** @brief Convert a long integer into a null-terminated decimal string.
- *
- * @param n     value to convert
- * @return      newly allocated decimal string, or NULL on allocation failure
- */
 char	*ft_ltoa(long n)
 {
 	size_t	len;

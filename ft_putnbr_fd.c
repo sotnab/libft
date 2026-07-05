@@ -3,20 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   ft_putnbr_fd.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 11:59:03 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 12:50:45 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:08:55 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-/** @brief Print number to a file descriptor
- *
- * @param s		string to print
- * @param fd	file descriptor
- */
 void	ft_putnbr_fd(int n, int fd)
 {
 	if (n < 0)

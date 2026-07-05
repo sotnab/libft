@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_itoa.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 09:43:49 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 11:45:41 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:08:01 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,12 +57,6 @@ static char	*convert_int(char *str, int n, int len)
 	return (str);
 }
 
-/** @brief Convert integer to an ascii string
- *
- * @param n		number
- * @return		pointer to converted string
- * @retval NULL	memory allocation fail
- */
 char	*ft_itoa(int n)
 {
 	size_t	len;

@@ -3,23 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcat.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 13:54:05 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 15:46:38 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:03:35 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stddef.h>
 #include "libft.h"
 
-/** @brief Concatenate string
- *
- * @param dst	destination
- * @param src	source
- * @param size	size of two strings combined + null terminating byte
- * @return		length of src + dest
- */
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
 	size_t	i;

@@ -6,22 +6,13 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/25 17:35:17 by wbaran            #+#    #+#             */
-/*   Updated: 2026/07/02 18:27:24 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:14:18 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include "ft_printf.h"
 
-/** @brief Print a pointer address or `(nil)` for NULL pointers.
- *
- * The pointer is converted to hexadecimal and prefixed with `0x`, while the
- * formatting flags are reset to values that make sense for pointer output.
- *
- * @param p      pointer to print
- * @param flags  formatting flags for the conversion
- * @return       number of bytes written to STDOUT
- */
 int	print_pointer(void *p, t_flags flags)
 {
 	char	*result;
@@ -40,15 +31,6 @@ int	print_pointer(void *p, t_flags flags)
 	return (print_formatted(result, flags));
 }
 
-/** @brief Convert and print a signed integer with the requested formatting.
- *
- * The function applies the relevant flag conflicts, handles sign and space
- * prefixes, and uses precision or zero-padding rules as required.
- *
- * @param number   integer value to convert
- * @param flags    formatting flags for the conversion
- * @return         number of bytes written to STDOUT
- */
 int	print_int(int number, t_flags flags)
 {
 	char	*result;
@@ -75,15 +57,6 @@ int	print_int(int number, t_flags flags)
 	return (print_formatted(result, flags));
 }
 
-/** @brief Convert and print an unsigned integer with precision support.
- *
- * The function clears sign-related flags and applies precision formatting
- * before sending the converted value to the shared output path.
- *
- * @param number   unsigned integer value to convert
- * @param flags    formatting flags for the conversion
- * @return         number of bytes written to STDOUT
- */
 int	print_uint(unsigned int number, t_flags flags)
 {
 	char	*result;
@@ -96,15 +69,6 @@ int	print_uint(unsigned int number, t_flags flags)
 	return (print_formatted(result, flags));
 }
 
-/** @brief Convert an unsigned integer to hexadecimal and print it.
- *
- * The function respects the `#` prefix flag and applies precision formatting
- * before sending the final string to the shared output routine.
- *
- * @param number   integer value to convert
- * @param flags    formatting flags for the conversion
- * @return         number of bytes written to STDOUT
- */
 int	print_hex(unsigned int number, t_flags flags)
 {
 	char	*result;

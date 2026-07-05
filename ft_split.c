@@ -3,17 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 22:17:10 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 15:25:25 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:07:45 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
 #include "libft.h"
-
-// TODO: handle malloc fail
 
 /** @brief Free a string array and its contents.
  * 
@@ -64,13 +62,6 @@ static char	**append_to_tab(char **old, char *src, size_t n)
 	return (result);
 }
 
-/** @brief Split a string by passed character and create an array of words
- *
- * @param s		string to split
- * @param c		delimiter
- * @return		pointer to an array of words
- * @retval NULL	memory allocation failed
- */
 char	**ft_split(char const *s, char c)
 {
 	char	**result;

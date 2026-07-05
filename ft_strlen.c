@@ -3,20 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlen.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/15 16:04:19 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 13:24:02 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:02:41 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stddef.h>
 
-/** @brief Get length of a string
- *
- * @param s		string
- * @return		length of src
- */
 size_t	ft_strlen(const char *s)
 {
 	size_t	length;

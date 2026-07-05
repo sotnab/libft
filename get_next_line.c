@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/28 19:33:23 by wbaran            #+#    #+#             */
-/*   Updated: 2026/07/02 18:39:43 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:10:34 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -90,14 +90,6 @@ static char	*new_buffer(int fd)
 	return (buffer);
 }
 
-/** @brief Function reads next line from file and returns new
- * allocated string with it
- * 
- * @details		function stores remaining data in buffer and frees it
- * 				after it reaches end of file
- * @param fd	file descriptor
- * @return		next line retrieved from file
- * */
 char	*get_next_line(int fd)
 {
 	static char	*buffer[1024] = {};

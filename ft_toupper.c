@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_toupper.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 14:38:26 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 16:10:31 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:04:09 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,12 +24,6 @@ static int	ft_islower(char c)
 	return (0);
 }
 
-/** @brief Return uppercase character
- *
- * @param c		character
- * @return		uppercase character
- * @retval c	if character is not an lowercase letter
- */
 int	ft_toupper(int c)
 {
 	if (ft_islower(c))

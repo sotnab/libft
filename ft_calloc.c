@@ -3,23 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_calloc.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 13:22:35 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 16:04:43 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:06:29 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
 #include "libft.h"
 
-/** @brief allocate memory filled with zeros
- *
- * @param nmemb	number of elements
- * @param size	size of element
- * @return		allocated cleared memory
- * @retval NULL	memory allocation error	or integer overflow
- */
 void	*ft_calloc(size_t nmemb, size_t size)
 {
 	size_t	calculated;

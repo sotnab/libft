@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/22 14:01:45 by wbaran            #+#    #+#             */
-/*   Updated: 2026/07/02 18:18:19 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:15:43 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,12 +26,6 @@ static void	convert_long(unsigned long number, int uppercase, char *str)
 		convert_long(number / 16, uppercase, str - 1);
 }
 
-/** @brief Convert long to a hexadecimal ascii string
- *
- * @param number	number to be converted
- * @param uppercase	uppercase
- * @return			string containing number in hexadecimal form
- */
 char	*ft_ultohex(unsigned long number, int uppercase)
 {
 	char			*result;

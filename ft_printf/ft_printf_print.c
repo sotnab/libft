@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/24 14:27:31 by wbaran            #+#    #+#             */
-/*   Updated: 2026/07/02 18:28:16 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:12:21 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,15 +16,6 @@
 #include "ft_printf.h"
 #include "libft.h"
 
-// handles (width, -, 0)
-/** @brief Function fills formatted string with spaces/zeros
- * to match specified width and aligns properly prints then passed
- * string into STDOUT and frees it
- * 
- * @param str	string to be printed
- * @param flags	flags
- * @retval		number of bytes printed into STDOUT
-*/
 int	print_formatted(char *str, t_flags flags)
 {
 	char	*result;
@@ -50,14 +41,6 @@ int	print_formatted(char *str, t_flags flags)
 	return (bytes);
 }
 
-// handles (width, -)
-/** @brief Function fills formatted character with spaces to
- * match specified width prints passed character into STDOUT
- * 
- * @param c		char to be printed
- * @param flags	flags
- * @retval		number of bytes printed into STDOUT
-*/
 int	print_formatted_char(unsigned char c, t_flags flags)
 {
 	char	*temp;

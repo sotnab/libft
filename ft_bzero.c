@@ -3,21 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/15 18:06:17 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 15:07:47 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:03:03 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stddef.h>
 #include "libft.h"
 
-/** @brief Fill memory with zeros
- *
- * @param s		memory address
- * @param n		length
- */
 void	ft_bzero(void *s, size_t n)
 {
 	if (s)

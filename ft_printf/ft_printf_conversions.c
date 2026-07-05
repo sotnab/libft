@@ -6,7 +6,7 @@
 /*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/22 09:41:47 by wbaran            #+#    #+#             */
-/*   Updated: 2026/07/02 18:44:38 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:12:44 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,17 +14,6 @@
 #include "libft.h"
 #include "ft_printf.h"
 
-/** @brief Parse a conversion specifier and dispatch it to the proper handler.
- *
- * The function advances past the '%' character, parses the optional flags,
- * width, and precision, updates the number of consumed characters, and
- * passes the result to the conversion-specific handler.
- *
- * @param args         variable arguments list
- * @param conversion   pointer to the '%' character in the format string
- * @param step         pointer to the total number of consumed characters
- * @return             number of bytes written to STDOUT
- */
 int	handle_conversion(va_list args, char *conversion, int *step)
 {
 	t_flags	flags;
@@ -45,15 +34,6 @@ int	handle_conversion(va_list args, char *conversion, int *step)
 	return (handle_type(args, conversion, flags));
 }
 
-/** @brief Parse the optional formatting flags from a conversion specifier.
- *
- * The function walks through the flag characters and updates the flag state
- * for the current conversion.
- *
- * @param conversion   pointer to the first character after the '%'
- * @param flags        pointer to the flag structure to update
- * @return             pointer to the first non-flag character
- */
 char	*handle_flags(char *conversion, t_flags *flags)
 {
 	const char	*c_flags = "-+0# ";
@@ -75,16 +55,6 @@ char	*handle_flags(char *conversion, t_flags *flags)
 	return (conversion);
 }
 
-/** @brief Select the appropriate conversion handler based on the type.
- *
- * The function reads the conversion character, extracts the matching argument
- * from the variadic list, and forwards it to the formatter for that type.
- *
- * @param args         variable arguments list
- * @param type         pointer to the conversion character
- * @param flags        formatting flags for the current conversion
- * @return             number of bytes written to STDOUT
- */
 int	handle_type(va_list args, char *type, t_flags flags)
 {
 	if (*type == 'c')

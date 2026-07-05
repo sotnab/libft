@@ -3,22 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalnum.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/15 15:46:15 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 11:29:59 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:01:55 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-/** @brief Check if c is an alphanumeric character
- *
- * @param c		character
- * @return		status
- * @retval 1	char is alphanumeric
- * @retval 0	char is not alphanumeric
- */
 int	ft_isalnum(int c)
 {
 	if (ft_isalpha(c) || ft_isdigit(c))

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/16 19:15:11 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 16:03:53 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:06:08 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,12 +28,6 @@ static int	ft_isspace(const char c)
 	return (0);
 }
 
-/** @brief Convert string to an integer
- *
- * @param nptr	string containing a number
- * @return		resulting integer
- * @retval 0	when string is NULL
- */
 int	ft_atoi(const char *nptr)
 {
 	int	result;

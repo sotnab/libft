@@ -3,20 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstiter.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 14:26:11 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 15:12:58 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:09:58 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-/** @brief Iterate over list and use passed function
- *
- * @param lst	pointer to list node
- * @param f		pointer to function to use for each node
- */
 void	ft_lstiter(t_list *lst, void (*f)(void *))
 {
 	while (lst)

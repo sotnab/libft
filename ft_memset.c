@@ -3,23 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memset.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/15 16:09:16 by wbaran            #+#    #+#             */
-/*   Updated: 2026/06/23 16:07:57 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/07/05 15:02:50 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stddef.h>
 
-/** @brief Set n bytes of memory to a specified value
- *
- * @param s		pointer to memory
- * @param c		value
- * @param n		number of bytes to set
- * @return		address of s
- * @retval s	when s is NULL
- */
 void	*ft_memset(void *s, int c, size_t n)
 {
 	size_t	i;
