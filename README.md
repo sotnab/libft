@@ -16,6 +16,7 @@ The library includes:
 * Character checking and conversion functions
 * Output functions
 * Simple linked list functions (`t_list`)
+* Additional project modules for reading lines from file descriptors (`get_next_line`) and formatting output (`ft_printf`)
 
 All functions are compiled into a static library (`libft.a`) that can be reused in future projects.
 
@@ -78,6 +79,11 @@ All functions are compiled into a static library (`libft.a`) that can be reused 
 * **`ft_lstmap.c`**: Iterates through a list and applies a function to create a new list.
 * **`ft_lstnew.c`**: Allocates and returns a new linked list node.
 * **`ft_lstsize.c`**: Counts the number of elements in a linked list.
+
+### Additional Modules
+
+* **`get_next_line.c`**: Reads one line at a time from a file descriptor, supporting buffered input across multiple calls.
+* **`ft_printf/`**: A custom implementation of the `printf` family of functions with support for common conversion specifiers and formatting options.
 
 ### Project Build & Metadata
 
