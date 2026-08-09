@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 22:17:10 by wbaran            #+#    #+#             */
-/*   Updated: 2026/07/05 15:07:45 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/08/09 16:50:41 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@
  * 
  * 	@param tab	string array to be freed
  */
-void	free_tab(char **tab)
+static void	free_tab(char **tab)
 {
 	size_t	i;
 
@@ -27,65 +27,87 @@ void	free_tab(char **tab)
 	free(tab);
 }
 
-/** @brief Append a new string to an array of strings
+/** @brief	Get the length of the next word in a string 
+ * 			and move pointer pointed to by str to the start of the next word
  *
- * @param old	pointer to an old array
- * @param src	pointer to a string
- * @param n		size of the new string
- * @return		pointer to the new array
- * @retval NULL	memory allocation failed
+ * 	@param str	pointer to the current position in the string
+ * 	@param sep	separator character
+ * 	@return	length of the next word
  */
-static char	**append_to_tab(char **old, char *src, size_t n)
+static int	word_len(char **str, char sep)
 {
-	char	**result;
-	size_t	i;
+	char	*end;
+
+	while (**str && **str == sep)
+		(*str)++;
+	end = *str;
+	while (*end && *end != sep)
+		end++;
+	return (end - *str);
+}
+
+/** @brief Count how many words are present in a string.
+ *
+ * 	@param str	string to analyze
+ * 	@param sep	separator character
+ * 	@return	number of words found
+ */
+static size_t	count_words(char *str, char sep)
+{
+	size_t	words;
 	size_t	len;
 
-	len = 0;
-	while (old && old[len])
-		len++;
-	result = malloc(sizeof(char *) * (len + 2));
-	if (!result)
+	words = 0;
+	while (*str)
 	{
-		free_tab(old);
-		return (NULL);
+		len = word_len(&str, sep);
+		if (len > 0)
+			words++;
+		str += len;
 	}
-	i = 0;
-	while (old && old[i])
-	{
-		result[i] = old[i];
-		i++;
-	}
-	result[i] = ft_substr(src, 0, n);
-	result[i + 1] = NULL;
-	free(old);
-	return (result);
+	return (words);
+}
+
+/** @brief	Extract the next word from a string and move pointed
+ * 			pointed to by str to next character after current word
+ *
+ * 	@param str	pointer to the current position in the string
+ * 	@param sep	separator character
+ * 	@return	newly allocated string containing the next word, or NULL on failure
+ */
+static char	*extract_word(char **str, char sep)
+{
+	size_t	len;
+	char	*word;
+
+	len = word_len(str, sep);
+	if (len > 0)
+		word = ft_substr(*str, 0, len);
+	*str += len;
+	return (word);
 }
 
 char	**ft_split(char const *s, char c)
 {
-	char	**result;
+	char	**splitted;
 	char	*str;
-	char	*start;
-	size_t	len;
+	size_t	words;
+	size_t	i;
 
-	str = (char *)s;
-	result = malloc(sizeof(char *));
-	if (!result)
+	if (!s)
 		return (NULL);
-	*result = NULL;
-	while (str && *str)
+	str = (char *)s;
+	words = count_words(str, c);
+	splitted = ft_calloc(words + 1, sizeof(char *));
+	if (!splitted)
+		return (NULL);
+	i = 0;
+	while (i < words)
 	{
-		while (*str && *str == c)
-			str++;
-		start = str;
-		while (*str && *str != c)
-			str++;
-		len = str - start;
-		if (start < str)
-			result = append_to_tab(result, start, len);
-		if (!result)
-			return (NULL);
+		splitted[i] = extract_word(&str, c);
+		if (!splitted[i])
+			return (free_tab(splitted), NULL);
+		i++;
 	}
-	return (result);
+	return (splitted);
 }
