@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_substr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 13:56:37 by wbaran            #+#    #+#             */
-/*   Updated: 2026/07/05 15:06:39 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/08/09 15:32:30 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,21 +15,22 @@
 
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
-	size_t	i;
-	size_t	j;
-	char	*result;
+	unsigned int	i;
+	char			*result;
 
 	if (!s)
 		return (NULL);
 	i = 0;
 	while (s[i] && i < start)
 		i++;
-	j = i;
-	while (s[j] && j < start + len)
-		j++;
-	result = malloc((j - i + 1) * sizeof(char));
+	if (i != start)
+		return (ft_strdup(""));
+	i = 0;
+	while (s[start + i] && i < len)
+		i++;
+	result = malloc(sizeof(char) * (i + 1));
 	if (!result)
 		return (NULL);
-	ft_strlcpy(result, (char *)s + i, j - i + 1);
+	ft_strlcpy(result, s + start, i + 1);
 	return (result);
 }

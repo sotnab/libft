@@ -47,6 +47,7 @@ MAKEFLAGS += --no-print-directory
 SRCS := ft_atoi.c \
 		ft_isalnum.c \
 		ft_isdigit.c \
+		ft_isspace.c \
 		ft_memcmp.c  \
 		ft_memset.c \
 		ft_strjoin.c \

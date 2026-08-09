@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wbaran <wbaran@student.42.fr>              +#+  +:+       +#+        */
+/*   By: wbaran <wbaran@student.42warsaw.pl>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/15 16:01:25 by wbaran            #+#    #+#             */
-/*   Updated: 2026/07/05 15:11:00 by wbaran           ###   ########.fr       */
+/*   Updated: 2026/08/09 13:32:05 by wbaran           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,6 +69,15 @@ int		ft_isascii(int c);
  * @retval 0	c is not a printable character
  */
 int		ft_isprint(int c);
+
+/** @brief Check if char is a whitespace
+ *
+ * @param c		character to check
+ * @return		status
+ * @retval 0	char is a whitespace
+ * @retval 1	char is not a whitespace
+*/
+int		ft_isspace(const char c);
 
 /** @brief Get length of a string
  *
